@@ -7,10 +7,23 @@
     <link rel="stylesheet" href="css/styles.css">
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
-        .filter-tabs { display: flex; justify-content: center; gap: 16px; margin-bottom: 64px; }
+        .filter-tabs { 
+            display: flex; justify-content: flex-start; gap: 16px; margin-bottom: 64px; 
+            overflow-x: auto; padding: 16px var(--sp-4); white-space: nowrap; -webkit-overflow-scrolling: touch;
+            scrollbar-width: none; /* Firefox */
+        }
+        @media (min-width: 768px) {
+            .filter-tabs { justify-content: center; }
+        }
+        .filter-tabs::-webkit-scrollbar { display: none; }
         .tab { 
+            flex-shrink: 0;
             padding: 10px 24px; border-radius: 100px; color: var(--text-med); font-weight: 500; cursor: pointer; 
             transition: var(--transition-master); background: var(--ui-surface); border: 1px solid var(--border-subtle);
+        }
+        @media (max-width: 600px) {
+            .filter-tabs { gap: 8px; margin-bottom: 32px; padding: 10px var(--sp-3); }
+            .tab { padding: 8px 16px; font-size: 0.8rem; }
         }
         .tab:hover, .tab.active { background: var(--brand-red); color: white; border-color: transparent; }
         
@@ -41,10 +54,15 @@
                 <a href="portfolio.html" class="active">Portfolio</a>
                 <a href="packages.html">Pricing</a>
                 <a href="contact.html">Contact</a>
+                <a href="contact.html" class="mobile-cta btn btn-primary" style="margin-top: 20px;">Start Project</a>
             </nav>
             <div class="nav-cta">
                 <a href="contact.html" class="btn btn-primary" style="padding: 8px 24px;">Start Your Project</a>
             </div>
+
+            <button class="menu-toggle">
+                <i data-lucide="menu"></i>
+            </button>
         </div>
     </header>
 

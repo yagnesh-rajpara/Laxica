@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | LAXICA - Strategic Enquiries Only</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 64px; margin-top: 64px; margin-bottom: 120px; }
+        .contact-card-v2 { padding: 48px; border-radius: var(--radius-xl); height: 100%; display: flex; flex-direction: column; gap: 40px; }
+        .contact-method-v2 { display: flex; align-items: flex-start; gap: 24px; }
+        .contact-method-v2 .icon-box { background: var(--brand-red-muted); padding: 18px; border-radius: 12px; color: var(--brand-red); }
+        .contact-method-v2 h4 { margin-bottom: 8px; font-size: 1.25rem; font-weight: 700; color: white; }
+        .contact-method-v2 p { color: var(--text-med); font-size: 0.95rem; }
+        .contact-method-v2 a { color: var(--brand-red); font-weight: 800; font-size: 0.8rem; text-decoration: none; letter-spacing: 1px; display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+        
+        .form-v2-group { margin-bottom: 32px; }
+        .form-v2-group label { display: block; margin-bottom: 12px; font-weight: 700; font-size: 0.75rem; color: var(--text-low); letter-spacing: 2px; text-transform: uppercase; }
+        .form-v2-group input, .form-v2-group select, .form-v2-group textarea { 
+            width: 100%; padding: 20px; background: var(--ui-surface); border: 1px solid var(--border-subtle); 
+            border-radius: var(--radius-md); color: white; transition: var(--transition-master); outline: none;
+        }
+        .form-v2-group input:focus, .form-v2-group select:focus, .form-v2-group textarea:focus { border-color: var(--brand-red); background: var(--ui-elevated); }
+        
+        @media (max-width: 1024px) { .contact-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body class="bg-dark">
+
+    <div id="scroll-progress" style="position: fixed; top: 0; left: 0; height: 1px; background: var(--brand-red); z-index: 2000; width: 0%;"></div>
+
+    <!-- Minimal Header -->
+    <header class="scrolled">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">LAX<span>ICA</span></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="packages.html">Pricing</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="https://wa.me/919016147187" class="btn btn-primary" style="padding: 8px 24px;">Start Your Project</a>
+            </div>
+        </div>
+    </header>
+
+    <section style="padding-top: 180px; text-align: center;">
+        <div class="container reveal">
+            <span class="badge" style="color: var(--brand-red); letter-spacing: 2px;">GLOBAL CONNECT</span>
+            <h1 style="font-size: 3.5rem; margin-top: 24px;">The Start of Your Transformation.</h1>
+            <p style="color: var(--text-med); max-width: 600px; margin-inline: auto; margin-top: 20px;">Strategic enquiries only. We focus on boutique quality for the most discerning 1% globally.</p>
+        </div>
+    </section>
+
+    <!-- Main Strategic Block -->
+    <section class="contact-section-v2">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Info Stack -->
+                <div class="reveal stagger-parent">
+                    <div class="glow-card contact-card-v2 stagger-item" style="border-radius: 40px;">
+                        <h3 style="font-size: 2rem; margin-bottom: 24px;">Direct Ops Hub.</h3>
+                        
+                        <div class="contact-method-v2">
+                            <div class="icon-box"><i data-lucide="zap"></i></div>
+                            <div>
+                                <h4>Instant Connection</h4>
+                                <p>WhatsApp directly for 15-minute response.</p>
+                                <a href="https://wa.me/919016147187">CHAT WITH US NOW <i data-lucide="arrow-right" style="width: 14px;"></i></a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method-v2">
+                            <div class="icon-box"><i data-lucide="shield"></i></div>
+                            <div>
+                                <h4>Global Enquiries</h4>
+                                <p>Email for detailed architectural proposals.</p>
+                                <a href="mailto:contact@laxica.in">SEND EMAIL <i data-lucide="arrow-right" style="width: 14px;"></i></a>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: auto; border-top: 1px solid var(--border-subtle); padding-top: 40px;">
+                             <p style="color: var(--text-low); font-style: italic; font-size: 0.9rem;">"Excellence is not an option; it's the only architecture we speak."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Stack -->
+                <div class="reveal stagger-parent">
+                    <div class="glow-card" style="padding: 64px; border-radius: 40px;">
+                        <h3 style="font-size: 2rem; margin-bottom: 48px;">Engage the Evolution.</h3>
+                        <form onsubmit="event.preventDefault(); window.location.href='https://wa.me/919016147187';">
+                            <div class="form-v2-group">
+                                <label>FULL NAME</label>
+                                <input type="text" placeholder="Johnathan Doe" required>
+                            </div>
+                            <div class="form-v2-group">
+                                <label>INTERESTED TIER</label>
+                                <select required>
+                                    <option value="basic">Basic Architecture (₹4,999)</option>
+                                    <option value="standard" selected>Brand Authority (₹14,999)</option>
+                                    <option value="corporate">Corporate Ecosystem (₹19,999+)</option>
+                                </select>
+                            </div>
+                            <div class="form-v2-group">
+                                <label>PROJECT OVERVIEW</label>
+                                <textarea rows="6" placeholder="Define your vision, market, and growth goals..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%; height: 72px; font-size: 1.25rem; font-weight: 800; border-radius: 20px;">BOOK STRATEGY CALL <i data-lucide="send"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Footer -->
+    <footer style="padding: 100px 0 40px 0; border-top: 1px solid var(--border-subtle); text-align: center;">
+         <div class="container">
+            <div class="logo jakarta" style="letter-spacing: 4px; opacity: 0.4;">LAXICA</div>
+            <p style="color: var(--text-low); font-size: 0.8rem; margin-top: 24px;">ENGINEERING FOR THE TOP 1%. &copy; 2026. MUMBAI, IN.</p>
+         </div>
+    </footer>
+
+    <script>lucide.createIcons();</script>
+    <script src="js/main.js"></script>
+</body>
+</html>
